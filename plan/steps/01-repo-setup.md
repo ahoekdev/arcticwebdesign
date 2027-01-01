@@ -2,5 +2,5 @@
 
 See [Repo](../decisions/repo.md).
 
-- [ ] Create the pnpm workspace
-- [ ] Pin Node.js
+- [x] Create the pnpm workspace
+- [x] Pin Node.js
