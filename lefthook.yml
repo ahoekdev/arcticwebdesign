@@ -1,0 +1,17 @@
+# Checks the files being committed. Changes nothing itself: run `just web fix`.
+assert_lefthook_installed: true
+
+pre-commit:
+  parallel: true
+  commands:
+    web-lint:
+      root: client/apps/web/
+      glob: "*.{ts,tsx,mts,js,mjs}"
+      run: pnpm lint {staged_files}
+    web-lint-style:
+      root: client/apps/web/
+      glob: "*.css"
+      run: pnpm exec stylelint --max-warnings 0 {staged_files}
+    web-format:
+      root: client/apps/web/
+      run: pnpm exec prettier --check --ignore-unknown {staged_files}

@@ -2,6 +2,11 @@
 default:
     @just --list --list-submodules
 
+# Activate the Git hook and install the packages, once after cloning
+setup:
+    lefthook install
+    just client install
+
 # Start Claude in a Docker sandbox for this repo
 sandbox:
     sbx run claude
