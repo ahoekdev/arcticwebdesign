@@ -26,7 +26,7 @@
   --space-12: 3rem;
   --space-16: 4rem;
 
-  /* Text sizes. The font itself (--font-body) is set in layout.tsx */
+  /* Text sizes. The font itself (--font-body) is set in font.ts */
   --text-sm: 0.875rem; /* Help text and labels */
   --text-base: 1rem; /* Normal text */
   --text-lg: 1.25rem; /* Small headings */

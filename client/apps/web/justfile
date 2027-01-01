@@ -2,6 +2,10 @@
 dev:
     pnpm dev
 
+# Show all components in Storybook
+storybook:
+    pnpm storybook
+
 # Report lint, type and formatting errors, without changing anything
 check:
     pnpm lint
