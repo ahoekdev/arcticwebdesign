@@ -19,6 +19,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "^10.3.0",
     "typescript": "^5"
   },
   "packageManager": "pnpm@12.31.0"
