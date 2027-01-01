@@ -16,3 +16,6 @@ mod client
 
 # Web app (client/apps/web)
 mod web 'client/apps/web'
+
+# Mobile app (client/apps/mobile)
+mod mobile 'client/apps/mobile'

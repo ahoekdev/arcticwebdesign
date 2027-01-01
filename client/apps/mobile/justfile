@@ -1,0 +1,3 @@
+# Start the mobile app
+dev:
+    pnpm start
