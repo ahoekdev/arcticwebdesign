@@ -1,0 +1,3 @@
+# Install the packages for the web and mobile apps
+install:
+    pnpm install

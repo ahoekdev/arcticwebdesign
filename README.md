@@ -4,8 +4,8 @@
 
 - [just](https://github.com/casey/just) — command runner for the recipes in the `justfile`
 - [sbx](https://docs.docker.com/ai/sandboxes/) — Docker Sandboxes CLI, signed in with `sbx login`
-- [Node.js](https://nodejs.org/) 26, the version in `.nvmrc`
-- [pnpm](https://pnpm.io/) 12, the version in `package.json`
+- [Node.js](https://nodejs.org/) 26, the version in `client/.nvmrc`
+- [pnpm](https://pnpm.io/) 12, the version in `client/package.json`
 
 ## Usage
 

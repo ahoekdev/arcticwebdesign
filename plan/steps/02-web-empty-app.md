@@ -2,5 +2,5 @@
 
 See [Web and mobile](../decisions/apps.md).
 
-- [ ] Create the app in `apps/web`
+- [ ] Create the app in `client/apps/web`
 - [ ] Add `just web`

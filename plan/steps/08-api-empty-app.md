@@ -3,7 +3,7 @@
 See [API](../decisions/api.md), [Repo](../decisions/repo.md).
 
 - [ ] Pin .NET
-- [ ] Create the project in `apps/api`
+- [ ] Create the project in `server`
 - [ ] Add `just api`
 
 **Done when:** a test endpoint responds.
