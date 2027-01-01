@@ -1,3 +1,7 @@
 {
-  "js/ts.tsdk.path": "client/apps/web/node_modules/typescript/lib"
+  "js/ts.tsdk.path": "client/apps/web/node_modules/typescript/lib",
+  "css.validate": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.stylelint": "explicit"
+  }
 }
