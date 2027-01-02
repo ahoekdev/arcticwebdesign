@@ -6,6 +6,18 @@ dev:
 storybook:
     pnpm storybook
 
+# Run all tests once
+test:
+    pnpm test
+
+# Run the tests, and again after each change
+test-watch:
+    pnpm test:watch
+
+# Install the browser for the tests
+install-browser:
+    pnpm exec playwright install chromium
+
 # Report lint, type and formatting errors, without changing anything
 check:
     pnpm lint

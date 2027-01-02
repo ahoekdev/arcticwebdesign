@@ -24,10 +24,12 @@ Always create projects with the official command line tools, such as `dotnet new
 
 | Recipe | Does |
 |---|---|
-| `just setup` | Activates the Git hook and installs the packages, once after cloning |
+| `just setup` | Activates the Git hook and installs the packages and test browser, once after cloning |
 | `just services` | Starts PostgreSQL and Mailpit in Docker Compose |
 | `just api`, `just web`, `just mobile` | Starts the app, directly on the machine |
 | `just web storybook` | Shows all web components in Storybook |
+| `just web test` | Runs all web tests once |
+| `just web test-watch` | Runs the web tests, and again after each change |
 | `just <app> check` | Reports lint errors, type errors and unformatted files, changes nothing |
 | `just <app> fix` | Formats and applies automatic lint fixes |
 

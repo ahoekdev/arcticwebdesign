@@ -2,5 +2,5 @@
 
 See [Repo](../decisions/repo.md).
 
-- [ ] Set up Vitest
-- [ ] Test a component from step 6
+- [x] Set up Vitest
+- [x] Test a component from step 6
