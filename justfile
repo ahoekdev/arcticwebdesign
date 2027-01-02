@@ -12,6 +12,9 @@ setup:
 sandbox:
     sbx run claude
 
+# API (server/Api)
+mod api 'server/Api'
+
 # Everything in client
 mod client
 
