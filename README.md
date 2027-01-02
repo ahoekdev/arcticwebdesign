@@ -7,6 +7,7 @@
 - [Lefthook](https://lefthook.dev/) — runs the checks before each commit
 - [Node.js](https://nodejs.org/) 26, the version in `client/.nvmrc`
 - [pnpm](https://pnpm.io/) 12, the version in `client/package.json`
+- [.NET SDK](https://dotnet.microsoft.com/download) 11, the version in `server/global.json`
 
 ## Usage
 

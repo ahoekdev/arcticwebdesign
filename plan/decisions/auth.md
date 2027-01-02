@@ -9,7 +9,7 @@ ASP.NET Core Identity with its bearer and refresh tokens, for both web and mobil
 
 Next.js therefore runs as a server, refreshes the tokens, and checks for CSRF on requests that change data.
 
-## Our own `AuthController`
+## Our own auth endpoints
 
 Used instead of `MapIdentityApi`, so client projects can change routes, responses and registration fields. Identity still handles password hashing, tokens and lockout.
 
